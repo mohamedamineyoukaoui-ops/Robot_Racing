@@ -1,0 +1,106 @@
+{
+ "note": "v6 held-out roads (2026-11-30, option B): never recorded or trained on; the same for v6.1 / v6 / v6.2",
+ "seed": 0,
+ "heldout": {
+  "loop_v6_mix12": {
+   "kind": "mix",
+   "light": "day",
+   "corner_share": 0.45,
+   "sharpest_bend": 0.78
+  },
+  "loop_v6_mix18": {
+   "kind": "mix",
+   "light": "day",
+   "corner_share": 0.23,
+   "sharpest_bend": 1.44
+  },
+  "loop_v6_mix26": {
+   "kind": "mix",
+   "light": "overcast",
+   "corner_share": 0.16,
+   "sharpest_bend": 0.59
+  },
+  "loop_v6_mix38": {
+   "kind": "mix",
+   "light": "overcast",
+   "corner_share": 0.52,
+   "sharpest_bend": 1.14
+  },
+  "loop_v6_mix60": {
+   "kind": "mix",
+   "light": "overcast",
+   "corner_share": 0.27,
+   "sharpest_bend": 1.25
+  },
+  "loop_v6_mix62": {
+   "kind": "mix",
+   "light": "hall",
+   "corner_share": 0.38,
+   "sharpest_bend": 0.77
+  },
+  "loop_v6_mix63": {
+   "kind": "mix",
+   "light": "hall with ceiling",
+   "corner_share": 0.28,
+   "sharpest_bend": 1.16
+  },
+  "loop_v6_mix71": {
+   "kind": "mix",
+   "light": "day",
+   "corner_share": 0.4,
+   "sharpest_bend": 1.39
+  },
+  "loop_v6_mix8": {
+   "kind": "mix",
+   "light": "golden hour",
+   "corner_share": 0.63,
+   "sharpest_bend": 1.17
+  },
+  "loop_v6_mix9": {
+   "kind": "mix",
+   "light": "hall with ceiling",
+   "corner_share": 0.34,
+   "sharpest_bend": 1.46
+  },
+  "loop_v6_warehouse3": {
+   "kind": "warehouse",
+   "light": "overcast",
+   "corner_share": 0.21,
+   "sharpest_bend": 0.69
+  },
+  "loop_v6_warren3": {
+   "kind": "warren",
+   "light": "hall with ceiling",
+   "corner_share": 0.18,
+   "sharpest_bend": 0.72
+  }
+ },
+ "validation": [
+  "loop_v6_gtrack2",
+  "loop_v6_mix12",
+  "loop_v6_mix18",
+  "loop_v6_mix26",
+  "loop_v6_mix38",
+  "loop_v6_mix46",
+  "loop_v6_mix60",
+  "loop_v6_mix62",
+  "loop_v6_mix63",
+  "loop_v6_mix71",
+  "loop_v6_mix8",
+  "loop_v6_mix9",
+  "loop_v6_rrl3",
+  "loop_v6_tight1",
+  "loop_v6_warehouse3",
+  "loop_v6_warren3"
+ ],
+ "test": [
+  "the 5 original tracks: roboracingleague_1, mini_monaco, generated_track, warren, warehouse"
+ ],
+ "split_note": "the operator, 2026-12-03: training 82 (the 79 original + monaco3, tight5, mix29); VALIDATION 16 = the 12 held-out + gtrack2, mix46, rrl3, tight1 moved from training (closest to the training roads of every 1-3 move, the real-track copies gtrack/rrl/warren/warehouse/monaco kept in training, + the most typical tight road so every road kind is validated; score 0.476 vs 0.789 before). Those 4 were already RECORDED: their Kaggle datasets stay, but training must SKIP them (key 'recorded_but_validation'). TEST = only the 5 original tracks.",
+ "recorded_but_validation": [
+  "loop_v6_gtrack2",
+  "loop_v6_mix46",
+  "loop_v6_rrl3",
+  "loop_v6_tight1"
+ ]
+}

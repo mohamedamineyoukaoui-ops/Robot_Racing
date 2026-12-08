@@ -1,0 +1,125 @@
+{
+ "summary": [
+  {
+   "group": "generated_track (clean)",
+   "road_iou": 0.985,
+   "line_recall": 0.9,
+   "line_precision": 0.9016,
+   "near_recall": 0.9649,
+   "near_precision": 0.9672,
+   "pos_err": 1.5179,
+   "xi_err_deg": 0.8198,
+   "pictures": 300
+  },
+  {
+   "group": "generated_track (dagger)",
+   "road_iou": 0.9779,
+   "line_recall": 0.85,
+   "line_precision": 0.9,
+   "near_recall": 0.9545,
+   "near_precision": 1.0,
+   "pos_err": 2.2786,
+   "xi_err_deg": 1.6619,
+   "pictures": 300
+  },
+  {
+   "group": "mini_monaco (clean)",
+   "road_iou": 0.9916,
+   "line_recall": 0.9183,
+   "line_precision": 0.9231,
+   "near_recall": 1.0,
+   "near_precision": 1.0,
+   "pos_err": 1.6717,
+   "xi_err_deg": 1.1043,
+   "pictures": 300
+  },
+  {
+   "group": "mini_monaco (dagger)",
+   "road_iou": 0.9917,
+   "line_recall": 0.8889,
+   "line_precision": 0.9231,
+   "near_recall": 1.0,
+   "near_precision": 1.0,
+   "pos_err": 1.8151,
+   "xi_err_deg": 1.408,
+   "pictures": 300
+  },
+  {
+   "group": "roboracingleague_1 (clean)",
+   "road_iou": 0.9778,
+   "line_recall": 0.9286,
+   "line_precision": 0.9333,
+   "near_recall": 1.0,
+   "near_precision": 1.0,
+   "pos_err": 2.3975,
+   "xi_err_deg": 1.3621,
+   "pictures": 300
+  },
+  {
+   "group": "roboracingleague_1 (dagger)",
+   "road_iou": 0.9752,
+   "line_recall": 0.9127,
+   "line_precision": 0.9412,
+   "near_recall": 1.0,
+   "near_precision": 1.0,
+   "pos_err": 3.6142,
+   "xi_err_deg": 2.0975,
+   "pictures": 300
+  },
+  {
+   "group": "v6 roads",
+   "road_iou": 0.9869,
+   "line_recall": 0.8333,
+   "line_precision": 0.4,
+   "near_recall": 1.0,
+   "near_precision": 1.0,
+   "pos_err": 5.6353,
+   "xi_err_deg": 3.5151,
+   "pictures": 297
+  },
+  {
+   "group": "warehouse (clean)",
+   "road_iou": 0.9854,
+   "line_recall": 0.9474,
+   "line_precision": 0.9351,
+   "near_recall": 0.9853,
+   "near_precision": 0.9697,
+   "pos_err": 1.8366,
+   "xi_err_deg": 1.2555,
+   "pictures": 300
+  },
+  {
+   "group": "warehouse (dagger)",
+   "road_iou": 0.9819,
+   "line_recall": 0.9474,
+   "line_precision": 0.9306,
+   "near_recall": 1.0,
+   "near_precision": 0.968,
+   "pos_err": 2.6846,
+   "xi_err_deg": 1.6636,
+   "pictures": 300
+  },
+  {
+   "group": "warren (clean)",
+   "road_iou": 0.9952,
+   "line_recall": 0.9615,
+   "line_precision": 0.9649,
+   "near_recall": 1.0,
+   "near_precision": 1.0,
+   "pos_err": 1.6393,
+   "xi_err_deg": 0.8411,
+   "pictures": 300
+  },
+  {
+   "group": "warren (dagger)",
+   "road_iou": 0.9954,
+   "line_recall": 0.9375,
+   "line_precision": 0.9667,
+   "near_recall": 1.0,
+   "near_precision": 1.0,
+   "pos_err": 2.2249,
+   "xi_err_deg": 0.8996,
+   "pictures": 300
+  }
+ ]
+}

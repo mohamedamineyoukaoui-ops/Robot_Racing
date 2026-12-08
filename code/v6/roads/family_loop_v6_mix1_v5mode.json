@@ -1,0 +1,117 @@
+{
+ "track": "loop_v6_mix1",
+ "margin": 0.12,
+ "best_lap_cached": 7.688,
+ "best_lap": 7.688,
+ "best_smooth": {
+  "curv_change_per_m": 0.043,
+  "accel_change_per_m": 0.129,
+  "full_throttle_pct": 0.0,
+  "braking_pct": 0.0
+ },
+ "smooth": {
+  "1": {
+   "W": 10977.8,
+   "lap": 7.765,
+   "gap_pct": 1.01,
+   "ok": true,
+   "curv_change_per_m": 0.011,
+   "accel_change_per_m": 0.025,
+   "full_throttle_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "2": {
+   "W": 69125.2,
+   "lap": 7.842,
+   "gap_pct": 2.0,
+   "ok": true,
+   "curv_change_per_m": 0.009,
+   "accel_change_per_m": 0.008,
+   "full_throttle_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "3": {
+   "W": 470988.4,
+   "lap": 7.92,
+   "gap_pct": 3.02,
+   "ok": true,
+   "curv_change_per_m": 0.007,
+   "accel_change_per_m": 0.002,
+   "full_throttle_pct": 0.0,
+   "braking_pct": 0.0
+  },
+  "4": null,
+  "5": null,
+  "6": null,
+  "7": null,
+  "8": null,
+  "9": null,
+  "10": null,
+  "11": null,
+  "12": null
+ },
+ "mincurv": {},
+ "sweep": [
+  {
+   "W": 3,
+   "gap_pct": 0.0,
+   "ok": true
+  },
+  {
+   "W": 10,
+   "gap_pct": 0.01,
+   "ok": true
+  },
+  {
+   "W": 30,
+   "gap_pct": 0.01,
+   "ok": true
+  },
+  {
+   "W": 100,
+   "gap_pct": 0.03,
+   "ok": true
+  },
+  {
+   "W": 300,
+   "gap_pct": 0.08,
+   "ok": true
+  },
+  {
+   "W": 1000,
+   "gap_pct": 0.2,
+   "ok": true
+  },
+  {
+   "W": 3000,
+   "gap_pct": 0.48,
+   "ok": true
+  },
+  {
+   "W": 10000,
+   "gap_pct": 0.95,
+   "ok": true
+  },
+  {
+   "W": 30000,
+   "gap_pct": 1.58,
+   "ok": true
+  },
+  {
+   "W": 100000,
+   "gap_pct": 2.18,
+   "ok": true
+  },
+  {
+   "W": 300000,
+   "gap_pct": 2.77,
+   "ok": true
+  },
+  {
+   "W": 1000000,
+   "gap_pct": 3.39,
+   "ok": true
+  }
+ ],
+ "minutes": 0.7
+}

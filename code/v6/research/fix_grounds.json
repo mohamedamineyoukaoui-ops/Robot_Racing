@@ -1,0 +1,90 @@
+{
+ "loop_v6_mix48": [
+  {
+   "redraw": 1,
+   "ground": "chevy (redrawn #1: the first ground looked white)",
+   "grey": 192.0,
+   "sat": 19.0,
+   "white": true
+  },
+  {
+   "redraw": 2,
+   "ground": "wood (redrawn #2: the first ground looked white)",
+   "grey": 69.0,
+   "sat": 180.0,
+   "white": false
+  }
+ ],
+ "loop_v6_mix20": [
+  {
+   "redraw": 1,
+   "ground": "sand (redrawn #1: the first ground looked white)",
+   "grey": 177.0,
+   "sat": 85.0,
+   "white": false
+  }
+ ],
+ "loop_v6_mix21": [
+  {
+   "redraw": 1,
+   "ground": "chevy (redrawn #1: the first ground looked white)",
+   "grey": 169.0,
+   "sat": 21.0,
+   "white": false
+  }
+ ],
+ "loop_v6_mix30": [
+  {
+   "redraw": 1,
+   "ground": "rrl (redrawn #1: the first ground looked white)",
+   "grey": 122.0,
+   "sat": 44.0,
+   "white": false
+  }
+ ],
+ "loop_v6_warren2": [
+  {
+   "redraw": 1,
+   "ground": "tinted sand (redrawn #1: the first ground looked white)",
+   "grey": 113.0,
+   "sat": 65.0,
+   "white": false
+  }
+ ],
+ "loop_v6_warehouse4": [
+  {
+   "redraw": 1,
+   "ground": "blue (redrawn #1: the first ground looked white)",
+   "grey": 113.0,
+   "sat": 174.0,
+   "white": false
+  }
+ ],
+ "loop_v6_warren4": [
+  {
+   "redraw": 1,
+   "ground": "emoji (redrawn #1: the first ground looked white)",
+   "grey": 180.0,
+   "sat": 171.0,
+   "white": false
+  }
+ ],
+ "loop_v6_mix6": [
+  {
+   "redraw": 1,
+   "ground": "tiles (redrawn #1: the first ground looked white)",
+   "grey": 112.0,
+   "sat": 127.0,
+   "white": false
+  }
+ ],
+ "loop_v6_mix9": [
+  {
+   "redraw": 1,
+   "ground": "tiles (redrawn #1: the first ground looked white)",
+   "grey": 182.0,
+   "sat": 163.0,
+   "white": false
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "2026-12-06: training roads with the test tracks' looks (research/clone_road.py + sim_style/track_looks.py): mm mini_monaco, gt generated_track, wr warren, wh warehouse; shapes = other training roads (cloned_from in family_<road>.json), never a track copy",
+ "roads": [
+  "loop_v6_lk_mm1",
+  "loop_v6_lk_gt1",
+  "loop_v6_lk_wr1",
+  "loop_v6_lk_wh1",
+  "loop_v6_lk_mm2",
+  "loop_v6_lk_gt2",
+  "loop_v6_lk_wr2",
+  "loop_v6_lk_wh2",
+  "loop_v6_lk_mm3",
+  "loop_v6_lk_gt3",
+  "loop_v6_lk_wr3",
+  "loop_v6_lk_wh3",
+  "loop_v6_lk_mm4",
+  "loop_v6_lk_gt4",
+  "loop_v6_lk_wr4",
+  "loop_v6_lk_wh4"
+ ],
+ "cloned_from": {
+  "loop_v6_lk_mm1": "loop_v6_mix16",
+  "loop_v6_lk_gt1": "loop_v6_mix20",
+  "loop_v6_lk_wr1": "loop_v6_mix54",
+  "loop_v6_lk_wh1": "loop_v6_mix13",
+  "loop_v6_lk_mm2": "loop_v6_mix7",
+  "loop_v6_lk_gt2": "loop_v6_mix29",
+  "loop_v6_lk_wr2": "loop_v6_mix49",
+  "loop_v6_lk_wh2": "loop_v6_mix22",
+  "loop_v6_lk_mm3": "loop_v6_mix44",
+  "loop_v6_lk_gt3": "loop_v6_mix53",
+  "loop_v6_lk_wr3": "loop_v6_mix67",
+  "loop_v6_lk_wh3": "loop_v6_mix65",
+  "loop_v6_lk_mm4": "loop_v6_mix59",
+  "loop_v6_lk_gt4": "loop_v6_mix70",
+  "loop_v6_lk_wr4": "loop_v6_mix61",
+  "loop_v6_lk_wh4": "loop_v6_mix42"
+ },
+ "new_roads": [
+  "loop_v6_nw1",
+  "loop_v6_nw2",
+  "loop_v6_nw3",
+  "loop_v6_nw4"
+ ],
+ "new_roads_note": "2026-12-06: new shapes (research/new_shapes.py), looks nw1 mm, nw2 wr, nw3 gt, nw4 wh; safety research/nw_safety.py: 0 unsafe experts, replay UNSAFE 0"
+}

@@ -1,0 +1,12 @@
+# versions used (Windows 11, Python 3.13)
+numpy==2.4.4
+scipy==1.15.2
+pandas
+matplotlib==3.10.1
+opencv-python
+pillow
+casadi==3.8.1          # minimum-time line and MPC (IPOPT included)
+torch==2.11.0          # CUDA 12.8 build; torch.compile needs triton (triton-windows on Windows)
+kaggle                 # only for v5/kaggle_publish.py
+scikit-learn           # offline representation studies
+pythonnet              # only for tools/sim_loop_patch (Mono.Cecil)

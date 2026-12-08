@@ -1,0 +1,25 @@
+{
+ "note": "experts whose PLAIN laps, in the car model (speed-dependent delay) with the following margin 0.07 m, get 3+ wheels over the line: the recorder must not drive them (never-out rule). Written by expert_laps_audit.py (AUDIT_ROADS=all); per-road grips: v6/grip_fit.py",
+ "roads": {
+  "loop_v6_lk_mm1": {},
+  "loop_v6_lk_mm2": {},
+  "loop_v6_lk_mm3": {},
+  "loop_v6_lk_mm4": {},
+  "loop_v6_lk_gt1": {},
+  "loop_v6_lk_gt2": {},
+  "loop_v6_lk_gt3": {},
+  "loop_v6_lk_gt4": {},
+  "loop_v6_lk_wr1": {},
+  "loop_v6_lk_wr2": {},
+  "loop_v6_lk_wr3": {},
+  "loop_v6_lk_wr4": {},
+  "loop_v6_lk_wh1": {},
+  "loop_v6_lk_wh2": {},
+  "loop_v6_lk_wh3": {},
+  "loop_v6_lk_wh4": {},
+  "loop_v6_nw1": {},
+  "loop_v6_nw2": {},
+  "loop_v6_nw3": {},
+  "loop_v6_nw4": {}
+ }
+}

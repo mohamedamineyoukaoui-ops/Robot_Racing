@@ -1,0 +1,2170 @@
+[
+ {
+  "file": "car_000.png",
+  "y0": 70,
+  "x0": 202,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.58
+ },
+ {
+  "file": "car_001.png",
+  "y0": 69,
+  "x0": 0,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.34
+ },
+ {
+  "file": "car_002.png",
+  "y0": 71,
+  "x0": 164,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.82
+ },
+ {
+  "file": "car_003.png",
+  "y0": 70,
+  "x0": 97,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.93
+ },
+ {
+  "file": "car_004.png",
+  "y0": 70,
+  "x0": 162,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.56
+ },
+ {
+  "file": "car_005.png",
+  "y0": 70,
+  "x0": 156,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.51
+ },
+ {
+  "file": "car_006.png",
+  "y0": 71,
+  "x0": 106,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 1.53
+ },
+ {
+  "file": "car_007.png",
+  "y0": 70,
+  "x0": 143,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.63
+ },
+ {
+  "file": "car_008.png",
+  "y0": 67,
+  "x0": 0,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.31
+ },
+ {
+  "file": "car_009.png",
+  "y0": 71,
+  "x0": 302,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 2.68
+ },
+ {
+  "file": "car_010.png",
+  "y0": 70,
+  "x0": 149,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.52
+ },
+ {
+  "file": "car_011.png",
+  "y0": 69,
+  "x0": 115,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 0.5
+ },
+ {
+  "file": "car_012.png",
+  "y0": 71,
+  "x0": 128,
+  "scene": "roboracingleague_1",
+  "body": "donkey",
+  "dist": 1.3
+ },
+ {
+  "file": "car_013.png",
+  "y0": 83,
+  "x0": 52,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 1.59
+ },
+ {
+  "file": "car_014.png",
+  "y0": 86,
+  "x0": 230,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 0.62
+ },
+ {
+  "file": "car_015.png",
+  "y0": 89,
+  "x0": 30,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 0.36
+ },
+ {
+  "file": "car_016.png",
+  "y0": 84,
+  "x0": 203,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 0.54
+ },
+ {
+  "file": "car_017.png",
+  "y0": 87,
+  "x0": 78,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 0.47
+ },
+ {
+  "file": "car_018.png",
+  "y0": 80,
+  "x0": 210,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 0.91
+ },
+ {
+  "file": "car_019.png",
+  "y0": 80,
+  "x0": 263,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 1.87
+ },
+ {
+  "file": "car_020.png",
+  "y0": 100,
+  "x0": 23,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 0.42
+ },
+ {
+  "file": "car_021.png",
+  "y0": 88,
+  "x0": 51,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 0.49
+ },
+ {
+  "file": "car_022.png",
+  "y0": 85,
+  "x0": 67,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 0.78
+ },
+ {
+  "file": "car_023.png",
+  "y0": 81,
+  "x0": 213,
+  "scene": "roboracingleague_1",
+  "body": "bare",
+  "dist": 0.71
+ },
+ {
+  "file": "car_024.png",
+  "y0": 78,
+  "x0": 180,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 0.96
+ },
+ {
+  "file": "car_025.png",
+  "y0": 94,
+  "x0": 219,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 0.34
+ },
+ {
+  "file": "car_026.png",
+  "y0": 78,
+  "x0": 247,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 2.04
+ },
+ {
+  "file": "car_027.png",
+  "y0": 77,
+  "x0": 224,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 1.61
+ },
+ {
+  "file": "car_028.png",
+  "y0": 79,
+  "x0": 144,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 0.83
+ },
+ {
+  "file": "car_029.png",
+  "y0": 96,
+  "x0": 160,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 0.35
+ },
+ {
+  "file": "car_030.png",
+  "y0": 81,
+  "x0": 211,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 0.85
+ },
+ {
+  "file": "car_031.png",
+  "y0": 89,
+  "x0": 166,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 0.48
+ },
+ {
+  "file": "car_032.png",
+  "y0": 96,
+  "x0": 0,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 0.37
+ },
+ {
+  "file": "car_033.png",
+  "y0": 99,
+  "x0": 148,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 0.3
+ },
+ {
+  "file": "car_034.png",
+  "y0": 85,
+  "x0": 160,
+  "scene": "roboracingleague_1",
+  "body": "car01",
+  "dist": 0.63
+ },
+ {
+  "file": "car_035.png",
+  "y0": 81,
+  "x0": 157,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.91
+ },
+ {
+  "file": "car_036.png",
+  "y0": 87,
+  "x0": 154,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.57
+ },
+ {
+  "file": "car_037.png",
+  "y0": 88,
+  "x0": 241,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.83
+ },
+ {
+  "file": "car_038.png",
+  "y0": 97,
+  "x0": 0,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.71
+ },
+ {
+  "file": "car_039.png",
+  "y0": 87,
+  "x0": 183,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.55
+ },
+ {
+  "file": "car_040.png",
+  "y0": 80,
+  "x0": 82,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 1.65
+ },
+ {
+  "file": "car_041.png",
+  "y0": 82,
+  "x0": 134,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.8
+ },
+ {
+  "file": "car_042.png",
+  "y0": 82,
+  "x0": 194,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.83
+ },
+ {
+  "file": "car_043.png",
+  "y0": 83,
+  "x0": 148,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.95
+ },
+ {
+  "file": "car_044.png",
+  "y0": 95,
+  "x0": 233,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.55
+ },
+ {
+  "file": "car_045.png",
+  "y0": 82,
+  "x0": 340,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 2.74
+ },
+ {
+  "file": "car_046.png",
+  "y0": 87,
+  "x0": 87,
+  "scene": "roboracingleague_1",
+  "body": "f1",
+  "dist": 0.66
+ },
+ {
+  "file": "car_047.png",
+  "y0": 92,
+  "x0": 219,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.71
+ },
+ {
+  "file": "car_048.png",
+  "y0": 88,
+  "x0": 17,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.46
+ },
+ {
+  "file": "car_049.png",
+  "y0": 97,
+  "x0": 119,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.34
+ },
+ {
+  "file": "car_050.png",
+  "y0": 90,
+  "x0": 111,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.31
+ },
+ {
+  "file": "car_051.png",
+  "y0": 95,
+  "x0": 0,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.48
+ },
+ {
+  "file": "car_052.png",
+  "y0": 78,
+  "x0": 159,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 1.12
+ },
+ {
+  "file": "car_053.png",
+  "y0": 90,
+  "x0": 121,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.36
+ },
+ {
+  "file": "car_054.png",
+  "y0": 83,
+  "x0": 225,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 1.16
+ },
+ {
+  "file": "car_055.png",
+  "y0": 72,
+  "x0": 205,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 1.16
+ },
+ {
+  "file": "car_056.png",
+  "y0": 97,
+  "x0": 0,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.37
+ },
+ {
+  "file": "car_057.png",
+  "y0": 97,
+  "x0": 228,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.36
+ },
+ {
+  "file": "car_058.png",
+  "y0": 89,
+  "x0": 196,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.54
+ },
+ {
+  "file": "car_059.png",
+  "y0": 85,
+  "x0": 150,
+  "scene": "roboracingleague_1",
+  "body": "cybertruck",
+  "dist": 0.58
+ },
+ {
+  "file": "car_060.png",
+  "y0": 71,
+  "x0": 222,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 0.83
+ },
+ {
+  "file": "car_061.png",
+  "y0": 70,
+  "x0": 148,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 0.72
+ },
+ {
+  "file": "car_062.png",
+  "y0": 68,
+  "x0": 0,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 0.52
+ },
+ {
+  "file": "car_065.png",
+  "y0": 71,
+  "x0": 189,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 1.08
+ },
+ {
+  "file": "car_066.png",
+  "y0": 68,
+  "x0": 68,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 0.45
+ },
+ {
+  "file": "car_067.png",
+  "y0": 65,
+  "x0": 252,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 0.37
+ },
+ {
+  "file": "car_068.png",
+  "y0": 69,
+  "x0": 85,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 0.49
+ },
+ {
+  "file": "car_070.png",
+  "y0": 67,
+  "x0": 224,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 0.38
+ },
+ {
+  "file": "car_071.png",
+  "y0": 0,
+  "x0": 178,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 0.31
+ },
+ {
+  "file": "car_072.png",
+  "y0": 70,
+  "x0": 81,
+  "scene": "generated_track",
+  "body": "donkey",
+  "dist": 0.57
+ },
+ {
+  "file": "car_075.png",
+  "y0": 104,
+  "x0": 110,
+  "scene": "generated_track",
+  "body": "bare",
+  "dist": 0.33
+ },
+ {
+  "file": "car_076.png",
+  "y0": 90,
+  "x0": 187,
+  "scene": "generated_track",
+  "body": "bare",
+  "dist": 0.39
+ },
+ {
+  "file": "car_078.png",
+  "y0": 95,
+  "x0": 222,
+  "scene": "generated_track",
+  "body": "bare",
+  "dist": 0.36
+ },
+ {
+  "file": "car_079.png",
+  "y0": 88,
+  "x0": 155,
+  "scene": "generated_track",
+  "body": "bare",
+  "dist": 0.52
+ },
+ {
+  "file": "car_080.png",
+  "y0": 88,
+  "x0": 73,
+  "scene": "generated_track",
+  "body": "bare",
+  "dist": 0.53
+ },
+ {
+  "file": "car_081.png",
+  "y0": 92,
+  "x0": 0,
+  "scene": "generated_track",
+  "body": "bare",
+  "dist": 0.45
+ },
+ {
+  "file": "car_083.png",
+  "y0": 79,
+  "x0": 216,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.85
+ },
+ {
+  "file": "car_084.png",
+  "y0": 97,
+  "x0": 0,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.38
+ },
+ {
+  "file": "car_085.png",
+  "y0": 80,
+  "x0": 182,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.8
+ },
+ {
+  "file": "car_087.png",
+  "y0": 79,
+  "x0": 154,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.93
+ },
+ {
+  "file": "car_088.png",
+  "y0": 84,
+  "x0": 143,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.65
+ },
+ {
+  "file": "car_089.png",
+  "y0": 79,
+  "x0": 231,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 1.2
+ },
+ {
+  "file": "car_090.png",
+  "y0": 82,
+  "x0": 218,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.93
+ },
+ {
+  "file": "car_091.png",
+  "y0": 89,
+  "x0": 77,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.51
+ },
+ {
+  "file": "car_092.png",
+  "y0": 103,
+  "x0": 249,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.38
+ },
+ {
+  "file": "car_093.png",
+  "y0": 92,
+  "x0": 0,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.41
+ },
+ {
+  "file": "car_094.png",
+  "y0": 104,
+  "x0": 211,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 0.33
+ },
+ {
+  "file": "car_095.png",
+  "y0": 71,
+  "x0": 204,
+  "scene": "generated_track",
+  "body": "car01",
+  "dist": 1.22
+ },
+ {
+  "file": "car_096.png",
+  "y0": 88,
+  "x0": 158,
+  "scene": "generated_track",
+  "body": "f1",
+  "dist": 0.48
+ },
+ {
+  "file": "car_098.png",
+  "y0": 86,
+  "x0": 166,
+  "scene": "generated_track",
+  "body": "f1",
+  "dist": 0.65
+ },
+ {
+  "file": "car_099.png",
+  "y0": 89,
+  "x0": 131,
+  "scene": "generated_track",
+  "body": "f1",
+  "dist": 0.49
+ },
+ {
+  "file": "car_100.png",
+  "y0": 94,
+  "x0": 0,
+  "scene": "generated_track",
+  "body": "f1",
+  "dist": 0.41
+ },
+ {
+  "file": "car_101.png",
+  "y0": 91,
+  "x0": 177,
+  "scene": "generated_track",
+  "body": "f1",
+  "dist": 0.5
+ },
+ {
+  "file": "car_102.png",
+  "y0": 97,
+  "x0": 172,
+  "scene": "generated_track",
+  "body": "f1",
+  "dist": 0.52
+ },
+ {
+  "file": "car_103.png",
+  "y0": 110,
+  "x0": 259,
+  "scene": "generated_track",
+  "body": "f1",
+  "dist": 0.38
+ },
+ {
+  "file": "car_105.png",
+  "y0": 86,
+  "x0": 186,
+  "scene": "generated_track",
+  "body": "f1",
+  "dist": 0.65
+ },
+ {
+  "file": "car_106.png",
+  "y0": 96,
+  "x0": 200,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 0.55
+ },
+ {
+  "file": "car_107.png",
+  "y0": 82,
+  "x0": 166,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 0.67
+ },
+ {
+  "file": "car_109.png",
+  "y0": 89,
+  "x0": 168,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 0.42
+ },
+ {
+  "file": "car_110.png",
+  "y0": 72,
+  "x0": 226,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 1.51
+ },
+ {
+  "file": "car_111.png",
+  "y0": 90,
+  "x0": 247,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 0.56
+ },
+ {
+  "file": "car_112.png",
+  "y0": 92,
+  "x0": 70,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 0.43
+ },
+ {
+  "file": "car_113.png",
+  "y0": 72,
+  "x0": 165,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 1.16
+ },
+ {
+  "file": "car_114.png",
+  "y0": 98,
+  "x0": 170,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 0.38
+ },
+ {
+  "file": "car_115.png",
+  "y0": 96,
+  "x0": 0,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 0.38
+ },
+ {
+  "file": "car_116.png",
+  "y0": 82,
+  "x0": 177,
+  "scene": "generated_track",
+  "body": "cybertruck",
+  "dist": 0.7
+ },
+ {
+  "file": "car_117.png",
+  "y0": 71,
+  "x0": 189,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.85
+ },
+ {
+  "file": "car_118.png",
+  "y0": 71,
+  "x0": 154,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.77
+ },
+ {
+  "file": "car_119.png",
+  "y0": 72,
+  "x0": 177,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 1.58
+ },
+ {
+  "file": "car_120.png",
+  "y0": 71,
+  "x0": 194,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 1.3
+ },
+ {
+  "file": "car_121.png",
+  "y0": 71,
+  "x0": 191,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 1.25
+ },
+ {
+  "file": "car_122.png",
+  "y0": 70,
+  "x0": 186,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.65
+ },
+ {
+  "file": "car_123.png",
+  "y0": 70,
+  "x0": 116,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.58
+ },
+ {
+  "file": "car_124.png",
+  "y0": 70,
+  "x0": 163,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.67
+ },
+ {
+  "file": "car_125.png",
+  "y0": 71,
+  "x0": 218,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 1.58
+ },
+ {
+  "file": "car_126.png",
+  "y0": 68,
+  "x0": 124,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.41
+ },
+ {
+  "file": "car_127.png",
+  "y0": 70,
+  "x0": 203,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.61
+ },
+ {
+  "file": "car_128.png",
+  "y0": 71,
+  "x0": 159,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.9
+ },
+ {
+  "file": "car_129.png",
+  "y0": 68,
+  "x0": 113,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.44
+ },
+ {
+  "file": "car_130.png",
+  "y0": 67,
+  "x0": 111,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.4
+ },
+ {
+  "file": "car_131.png",
+  "y0": 69,
+  "x0": 253,
+  "scene": "warren",
+  "body": "donkey",
+  "dist": 0.53
+ },
+ {
+  "file": "car_132.png",
+  "y0": 81,
+  "x0": 160,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 0.81
+ },
+ {
+  "file": "car_133.png",
+  "y0": 78,
+  "x0": 174,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 1.16
+ },
+ {
+  "file": "car_134.png",
+  "y0": 78,
+  "x0": 193,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 1.33
+ },
+ {
+  "file": "car_135.png",
+  "y0": 93,
+  "x0": 0,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 0.34
+ },
+ {
+  "file": "car_136.png",
+  "y0": 86,
+  "x0": 203,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 0.57
+ },
+ {
+  "file": "car_137.png",
+  "y0": 86,
+  "x0": 104,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 0.49
+ },
+ {
+  "file": "car_138.png",
+  "y0": 77,
+  "x0": 184,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 1.39
+ },
+ {
+  "file": "car_139.png",
+  "y0": 93,
+  "x0": 135,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 0.44
+ },
+ {
+  "file": "car_140.png",
+  "y0": 93,
+  "x0": 180,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 0.41
+ },
+ {
+  "file": "car_141.png",
+  "y0": 78,
+  "x0": 213,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 1.1
+ },
+ {
+  "file": "car_142.png",
+  "y0": 72,
+  "x0": 167,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 1.26
+ },
+ {
+  "file": "car_143.png",
+  "y0": 78,
+  "x0": 214,
+  "scene": "warren",
+  "body": "bare",
+  "dist": 1.26
+ },
+ {
+  "file": "car_144.png",
+  "y0": 72,
+  "x0": 192,
+  "scene": "warren",
+  "body": "car01",
+  "dist": 1.29
+ },
+ {
+  "file": "car_145.png",
+  "y0": 87,
+  "x0": 96,
+  "scene": "warren",
+  "body": "car01",
+  "dist": 0.45
+ },
+ {
+  "file": "car_146.png",
+  "y0": 87,
+  "x0": 38,
+  "scene": "warren",
+  "body": "car01",
+  "dist": 0.49
+ },
+ {
+  "file": "car_147.png",
+  "y0": 72,
+  "x0": 215,
+  "scene": "warren",
+  "body": "car01",
+  "dist": 1.93
+ },
+ {
+  "file": "car_148.png",
+  "y0": 83,
+  "x0": 200,
+  "scene": "warren",
+  "body": "car01",
+  "dist": 0.58
+ },
+ {
+  "file": "car_149.png",
+  "y0": 76,
+  "x0": 199,
+  "scene": "warren",
+  "body": "car01",
+  "dist": 1.53
+ },
+ {
+  "file": "car_150.png",
+  "y0": 77,
+  "x0": 182,
+  "scene": "warren",
+  "body": "car01",
+  "dist": 1.13
+ },
+ {
+  "file": "car_151.png",
+  "y0": 79,
+  "x0": 220,
+  "scene": "warren",
+  "body": "car01",
+  "dist": 0.93
+ },
+ {
+  "file": "car_152.png",
+  "y0": 88,
+  "x0": 136,
+  "scene": "warren",
+  "body": "car01",
+  "dist": 0.47
+ },
+ {
+  "file": "car_153.png",
+  "y0": 84,
+  "x0": 81,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 0.82
+ },
+ {
+  "file": "car_154.png",
+  "y0": 72,
+  "x0": 278,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 2.75
+ },
+ {
+  "file": "car_155.png",
+  "y0": 116,
+  "x0": 249,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 0.32
+ },
+ {
+  "file": "car_156.png",
+  "y0": 89,
+  "x0": 63,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 0.52
+ },
+ {
+  "file": "car_157.png",
+  "y0": 80,
+  "x0": 211,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 0.98
+ },
+ {
+  "file": "car_158.png",
+  "y0": 80,
+  "x0": 187,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 1.0
+ },
+ {
+  "file": "car_159.png",
+  "y0": 90,
+  "x0": 183,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 0.54
+ },
+ {
+  "file": "car_160.png",
+  "y0": 77,
+  "x0": 166,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 1.45
+ },
+ {
+  "file": "car_161.png",
+  "y0": 98,
+  "x0": 0,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 0.41
+ },
+ {
+  "file": "car_162.png",
+  "y0": 77,
+  "x0": 166,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 1.51
+ },
+ {
+  "file": "car_163.png",
+  "y0": 92,
+  "x0": 233,
+  "scene": "warren",
+  "body": "f1",
+  "dist": 0.49
+ },
+ {
+  "file": "car_164.png",
+  "y0": 72,
+  "x0": 193,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 1.49
+ },
+ {
+  "file": "car_165.png",
+  "y0": 95,
+  "x0": 191,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 0.54
+ },
+ {
+  "file": "car_166.png",
+  "y0": 72,
+  "x0": 200,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 1.36
+ },
+ {
+  "file": "car_167.png",
+  "y0": 84,
+  "x0": 226,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 0.6
+ },
+ {
+  "file": "car_168.png",
+  "y0": 95,
+  "x0": 238,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 0.4
+ },
+ {
+  "file": "car_169.png",
+  "y0": 92,
+  "x0": 116,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 0.37
+ },
+ {
+  "file": "car_170.png",
+  "y0": 96,
+  "x0": 0,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 0.35
+ },
+ {
+  "file": "car_171.png",
+  "y0": 98,
+  "x0": 132,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 0.42
+ },
+ {
+  "file": "car_172.png",
+  "y0": 110,
+  "x0": 0,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 0.31
+ },
+ {
+  "file": "car_173.png",
+  "y0": 87,
+  "x0": 113,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 0.56
+ },
+ {
+  "file": "car_174.png",
+  "y0": 80,
+  "x0": 156,
+  "scene": "warren",
+  "body": "cybertruck",
+  "dist": 0.84
+ },
+ {
+  "file": "car_175.png",
+  "y0": 71,
+  "x0": 238,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 1.5
+ },
+ {
+  "file": "car_176.png",
+  "y0": 71,
+  "x0": 181,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 1.03
+ },
+ {
+  "file": "car_177.png",
+  "y0": 71,
+  "x0": 221,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 1.36
+ },
+ {
+  "file": "car_178.png",
+  "y0": 69,
+  "x0": 234,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 0.55
+ },
+ {
+  "file": "car_179.png",
+  "y0": 66,
+  "x0": 0,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 0.36
+ },
+ {
+  "file": "car_180.png",
+  "y0": 71,
+  "x0": 87,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 0.87
+ },
+ {
+  "file": "car_181.png",
+  "y0": 71,
+  "x0": 200,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 1.04
+ },
+ {
+  "file": "car_182.png",
+  "y0": 70,
+  "x0": 204,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 0.74
+ },
+ {
+  "file": "car_183.png",
+  "y0": 71,
+  "x0": 250,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 2.42
+ },
+ {
+  "file": "car_184.png",
+  "y0": 71,
+  "x0": 183,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 0.87
+ },
+ {
+  "file": "car_185.png",
+  "y0": 70,
+  "x0": 276,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 0.33
+ },
+ {
+  "file": "car_186.png",
+  "y0": 67,
+  "x0": 0,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 0.31
+ },
+ {
+  "file": "car_187.png",
+  "y0": 71,
+  "x0": 172,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 0.97
+ },
+ {
+  "file": "car_188.png",
+  "y0": 69,
+  "x0": 143,
+  "scene": "warehouse",
+  "body": "donkey",
+  "dist": 0.47
+ },
+ {
+  "file": "car_189.png",
+  "y0": 78,
+  "x0": 175,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 1.05
+ },
+ {
+  "file": "car_190.png",
+  "y0": 84,
+  "x0": 221,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 0.55
+ },
+ {
+  "file": "car_191.png",
+  "y0": 72,
+  "x0": 200,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 1.36
+ },
+ {
+  "file": "car_192.png",
+  "y0": 87,
+  "x0": 212,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 0.44
+ },
+ {
+  "file": "car_193.png",
+  "y0": 72,
+  "x0": 148,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 1.24
+ },
+ {
+  "file": "car_194.png",
+  "y0": 80,
+  "x0": 177,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 0.76
+ },
+ {
+  "file": "car_195.png",
+  "y0": 72,
+  "x0": 145,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 1.41
+ },
+ {
+  "file": "car_196.png",
+  "y0": 78,
+  "x0": 188,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 1.21
+ },
+ {
+  "file": "car_197.png",
+  "y0": 85,
+  "x0": 165,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 0.62
+ },
+ {
+  "file": "car_198.png",
+  "y0": 82,
+  "x0": 227,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 0.71
+ },
+ {
+  "file": "car_199.png",
+  "y0": 81,
+  "x0": 121,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 0.79
+ },
+ {
+  "file": "car_200.png",
+  "y0": 81,
+  "x0": 216,
+  "scene": "warehouse",
+  "body": "bare",
+  "dist": 0.81
+ },
+ {
+  "file": "car_201.png",
+  "y0": 82,
+  "x0": 83,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 0.7
+ },
+ {
+  "file": "car_202.png",
+  "y0": 81,
+  "x0": 248,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 0.9
+ },
+ {
+  "file": "car_203.png",
+  "y0": 79,
+  "x0": 145,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 0.84
+ },
+ {
+  "file": "car_204.png",
+  "y0": 79,
+  "x0": 226,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 1.1
+ },
+ {
+  "file": "car_205.png",
+  "y0": 72,
+  "x0": 161,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 1.08
+ },
+ {
+  "file": "car_206.png",
+  "y0": 72,
+  "x0": 164,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 1.11
+ },
+ {
+  "file": "car_207.png",
+  "y0": 72,
+  "x0": 157,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 1.61
+ },
+ {
+  "file": "car_208.png",
+  "y0": 72,
+  "x0": 175,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 1.21
+ },
+ {
+  "file": "car_209.png",
+  "y0": 80,
+  "x0": 217,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 0.81
+ },
+ {
+  "file": "car_210.png",
+  "y0": 72,
+  "x0": 185,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 1.27
+ },
+ {
+  "file": "car_211.png",
+  "y0": 97,
+  "x0": 0,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 0.37
+ },
+ {
+  "file": "car_212.png",
+  "y0": 78,
+  "x0": 177,
+  "scene": "warehouse",
+  "body": "car01",
+  "dist": 0.99
+ },
+ {
+  "file": "car_213.png",
+  "y0": 72,
+  "x0": 221,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 1.72
+ },
+ {
+  "file": "car_214.png",
+  "y0": 99,
+  "x0": 221,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 0.37
+ },
+ {
+  "file": "car_215.png",
+  "y0": 101,
+  "x0": 298,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 0.39
+ },
+ {
+  "file": "car_216.png",
+  "y0": 83,
+  "x0": 173,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 0.74
+ },
+ {
+  "file": "car_217.png",
+  "y0": 80,
+  "x0": 190,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 0.97
+ },
+ {
+  "file": "car_218.png",
+  "y0": 98,
+  "x0": 0,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 0.39
+ },
+ {
+  "file": "car_219.png",
+  "y0": 90,
+  "x0": 146,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 0.56
+ },
+ {
+  "file": "car_220.png",
+  "y0": 81,
+  "x0": 198,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 0.89
+ },
+ {
+  "file": "car_221.png",
+  "y0": 80,
+  "x0": 150,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 1.09
+ },
+ {
+  "file": "car_222.png",
+  "y0": 93,
+  "x0": 212,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 0.44
+ },
+ {
+  "file": "car_223.png",
+  "y0": 84,
+  "x0": 223,
+  "scene": "warehouse",
+  "body": "f1",
+  "dist": 0.68
+ },
+ {
+  "file": "car_224.png",
+  "y0": 79,
+  "x0": 192,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.93
+ },
+ {
+  "file": "car_225.png",
+  "y0": 98,
+  "x0": 211,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.36
+ },
+ {
+  "file": "car_226.png",
+  "y0": 81,
+  "x0": 125,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.76
+ },
+ {
+  "file": "car_227.png",
+  "y0": 82,
+  "x0": 185,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.64
+ },
+ {
+  "file": "car_228.png",
+  "y0": 98,
+  "x0": 245,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.34
+ },
+ {
+  "file": "car_229.png",
+  "y0": 88,
+  "x0": 0,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.4
+ },
+ {
+  "file": "car_230.png",
+  "y0": 91,
+  "x0": 260,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.44
+ },
+ {
+  "file": "car_231.png",
+  "y0": 79,
+  "x0": 216,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.88
+ },
+ {
+  "file": "car_232.png",
+  "y0": 72,
+  "x0": 220,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 1.67
+ },
+ {
+  "file": "car_233.png",
+  "y0": 79,
+  "x0": 167,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.97
+ },
+ {
+  "file": "car_234.png",
+  "y0": 95,
+  "x0": 284,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.44
+ },
+ {
+  "file": "car_235.png",
+  "y0": 101,
+  "x0": 92,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.34
+ },
+ {
+  "file": "car_236.png",
+  "y0": 97,
+  "x0": 0,
+  "scene": "warehouse",
+  "body": "cybertruck",
+  "dist": 0.4
+ },
+ {
+  "file": "car_237.png",
+  "y0": 64,
+  "x0": 0,
+  "scene": "mini_monaco",
+  "body": "donkey",
+  "dist": 0.37
+ },
+ {
+  "file": "car_238.png",
+  "y0": 71,
+  "x0": 102,
+  "scene": "mini_monaco",
+  "body": "donkey",
+  "dist": 1.21
+ },
+ {
+  "file": "car_239.png",
+  "y0": 71,
+  "x0": 266,
+  "scene": "mini_monaco",
+  "body": "donkey",
+  "dist": 1.91
+ },
+ {
+  "file": "car_240.png",
+  "y0": 71,
+  "x0": 144,
+  "scene": "mini_monaco",
+  "body": "donkey",
+  "dist": 0.83
+ },
+ {
+  "file": "car_241.png",
+  "y0": 61,
+  "x0": 55,
+  "scene": "mini_monaco",
+  "body": "donkey",
+  "dist": 0.33
+ },
+ {
+  "file": "car_243.png",
+  "y0": 71,
+  "x0": 190,
+  "scene": "mini_monaco",
+  "body": "donkey",
+  "dist": 1.18
+ },
+ {
+  "file": "car_244.png",
+  "y0": 69,
+  "x0": 191,
+  "scene": "mini_monaco",
+  "body": "donkey",
+  "dist": 0.41
+ },
+ {
+  "file": "car_245.png",
+  "y0": 71,
+  "x0": 154,
+  "scene": "mini_monaco",
+  "body": "donkey",
+  "dist": 1.33
+ },
+ {
+  "file": "car_246.png",
+  "y0": 71,
+  "x0": 198,
+  "scene": "mini_monaco",
+  "body": "donkey",
+  "dist": 1.08
+ },
+ {
+  "file": "car_248.png",
+  "y0": 101,
+  "x0": 286,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.34
+ },
+ {
+  "file": "car_249.png",
+  "y0": 88,
+  "x0": 0,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.47
+ },
+ {
+  "file": "car_250.png",
+  "y0": 89,
+  "x0": 193,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.39
+ },
+ {
+  "file": "car_251.png",
+  "y0": 99,
+  "x0": 194,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.37
+ },
+ {
+  "file": "car_252.png",
+  "y0": 92,
+  "x0": 0,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.37
+ },
+ {
+  "file": "car_254.png",
+  "y0": 84,
+  "x0": 23,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 1.35
+ },
+ {
+  "file": "car_255.png",
+  "y0": 79,
+  "x0": 148,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.89
+ },
+ {
+  "file": "car_256.png",
+  "y0": 103,
+  "x0": 208,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.37
+ },
+ {
+  "file": "car_257.png",
+  "y0": 82,
+  "x0": 174,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.72
+ },
+ {
+  "file": "car_260.png",
+  "y0": 89,
+  "x0": 195,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.5
+ },
+ {
+  "file": "car_261.png",
+  "y0": 84,
+  "x0": 161,
+  "scene": "mini_monaco",
+  "body": "bare",
+  "dist": 0.56
+ },
+ {
+  "file": "car_264.png",
+  "y0": 92,
+  "x0": 53,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 0.51
+ },
+ {
+  "file": "car_265.png",
+  "y0": 78,
+  "x0": 171,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 1.07
+ },
+ {
+  "file": "car_267.png",
+  "y0": 72,
+  "x0": 171,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 1.24
+ },
+ {
+  "file": "car_268.png",
+  "y0": 78,
+  "x0": 216,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 1.04
+ },
+ {
+  "file": "car_269.png",
+  "y0": 89,
+  "x0": 181,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 0.44
+ },
+ {
+  "file": "car_270.png",
+  "y0": 77,
+  "x0": 18,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 2.52
+ },
+ {
+  "file": "car_271.png",
+  "y0": 92,
+  "x0": 152,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 0.45
+ },
+ {
+  "file": "car_272.png",
+  "y0": 102,
+  "x0": 0,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 0.33
+ },
+ {
+  "file": "car_273.png",
+  "y0": 81,
+  "x0": 93,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 0.82
+ },
+ {
+  "file": "car_274.png",
+  "y0": 72,
+  "x0": 183,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 1.19
+ },
+ {
+  "file": "car_275.png",
+  "y0": 101,
+  "x0": 0,
+  "scene": "mini_monaco",
+  "body": "car01",
+  "dist": 0.43
+ },
+ {
+  "file": "car_276.png",
+  "y0": 103,
+  "x0": 237,
+  "scene": "mini_monaco",
+  "body": "f1",
+  "dist": 0.35
+ },
+ {
+  "file": "car_277.png",
+  "y0": 94,
+  "x0": 211,
+  "scene": "mini_monaco",
+  "body": "f1",
+  "dist": 0.43
+ },
+ {
+  "file": "car_279.png",
+  "y0": 85,
+  "x0": 259,
+  "scene": "mini_monaco",
+  "body": "f1",
+  "dist": 1.17
+ },
+ {
+  "file": "car_280.png",
+  "y0": 80,
+  "x0": 220,
+  "scene": "mini_monaco",
+  "body": "f1",
+  "dist": 1.22
+ },
+ {
+  "file": "car_281.png",
+  "y0": 95,
+  "x0": 65,
+  "scene": "mini_monaco",
+  "body": "f1",
+  "dist": 0.49
+ },
+ {
+  "file": "car_283.png",
+  "y0": 97,
+  "x0": 226,
+  "scene": "mini_monaco",
+  "body": "f1",
+  "dist": 0.45
+ },
+ {
+  "file": "car_285.png",
+  "y0": 79,
+  "x0": 195,
+  "scene": "mini_monaco",
+  "body": "cybertruck",
+  "dist": 0.94
+ },
+ {
+  "file": "car_286.png",
+  "y0": 102,
+  "x0": 212,
+  "scene": "mini_monaco",
+  "body": "cybertruck",
+  "dist": 0.36
+ },
+ {
+  "file": "car_287.png",
+  "y0": 109,
+  "x0": 214,
+  "scene": "mini_monaco",
+  "body": "cybertruck",
+  "dist": 0.31
+ },
+ {
+  "file": "car_288.png",
+  "y0": 82,
+  "x0": 201,
+  "scene": "mini_monaco",
+  "body": "cybertruck",
+  "dist": 0.6
+ },
+ {
+  "file": "car_289.png",
+  "y0": 80,
+  "x0": 206,
+  "scene": "mini_monaco",
+  "body": "cybertruck",
+  "dist": 1.24
+ },
+ {
+  "file": "car_290.png",
+  "y0": 81,
+  "x0": 122,
+  "scene": "mini_monaco",
+  "body": "cybertruck",
+  "dist": 0.71
+ },
+ {
+  "file": "car_291.png",
+  "y0": 80,
+  "x0": 212,
+  "scene": "mini_monaco",
+  "body": "cybertruck",
+  "dist": 0.89
+ },
+ {
+  "file": "car_294.png",
+  "y0": 80,
+  "x0": 204,
+  "scene": "mini_monaco",
+  "body": "cybertruck",
+  "dist": 0.89
+ }
+]

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.npz
+*.stop
+.kaggle*/
+kaggle*.json
+!code/**/settings*.json
+.env
+.vscode/
+.idea/

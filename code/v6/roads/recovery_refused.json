@@ -1,0 +1,94 @@
+{
+ "note": "points where recovery_verify.py (the acceptance test, recorder-like worst starts) found an unsafe setup although the grid limit allowed it (safety is not monotone in size / start): recovery_limits_gpu.write_point_limits sets the limit to 0 there (2026-12-04)",
+ "roads": {
+  "loop_v6_mix18": [
+   {
+    "expert": "best",
+    "kind": "edge",
+    "angle": 0,
+    "point": 148,
+    "found": "recovery_verify_val_s1.csv: size 0.075, 3 wheels"
+   }
+  ],
+  "loop_v6_mix38": [
+   {
+    "expert": "best",
+    "kind": "edge",
+    "angle": 0,
+    "point": 164,
+    "found": "recovery_verify_val_s1.csv: size 0.125, 3 wheels"
+   }
+  ],
+  "loop_v6_mix62": [
+   {
+    "expert": "smooth2",
+    "kind": "edge",
+    "angle": 0,
+    "point": 296,
+    "found": "recovery_verify_val_s1.csv: size 0.400, 4 wheels"
+   },
+   {
+    "expert": "smooth2",
+    "kind": "edge",
+    "angle": 4,
+    "point": 162,
+    "found": "recovery_verify_val_s1.csv: size 0.125, 3 wheels"
+   },
+   {
+    "expert": "smooth3",
+    "kind": "edge",
+    "angle": 4,
+    "point": 289,
+    "found": "recovery_verify_val_s1.csv: size 0.100, 4 wheels"
+   },
+   {
+    "expert": "best",
+    "kind": "edge",
+    "angle": 8,
+    "point": 259,
+    "found": "recovery_verify_val_s3.csv: size 0.200, 3 wheels"
+   }
+  ],
+  "loop_v6_mix11": [
+   {
+    "expert": "smooth1",
+    "kind": "edge",
+    "angle": 8,
+    "point": 231,
+    "found": "recovery_verify_train_s3.csv: size 0.050, 2 wheels"
+   },
+   {
+    "expert": "smooth3",
+    "kind": "fast",
+    "angle": 0,
+    "point": 251,
+    "found": "recovery_verify_train_s3.csv: size 0.270, 2 wheels"
+   }
+  ],
+  "loop_v6_mix29": [
+   {
+    "expert": "smooth4",
+    "kind": "edge",
+    "angle": 4,
+    "point": 112,
+    "found": "recovery_verify_train_s3.csv: size 0.150, 3 wheels"
+   },
+   {
+    "expert": "smooth2",
+    "kind": "edge",
+    "angle": 4,
+    "point": 223,
+    "found": "recovery_verify_train_s1.csv: size 0.125, 3 wheels"
+   }
+  ],
+  "loop_v6_monaco2": [
+   {
+    "expert": "smooth2",
+    "kind": "fast",
+    "angle": 0,
+    "point": 309,
+    "found": "recovery_verify_train_s2.csv: size 0.314, 3 wheels"
+   }
+  ]
+ }
+}

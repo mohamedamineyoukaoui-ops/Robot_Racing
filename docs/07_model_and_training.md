@@ -1,6 +1,6 @@
-# Network and training
+# HachamiNet: network and training
 
-The driving network is called **HachamiNet**: a residual CNN that turns the current camera picture into 800 tokens,
+HachamiNet is a residual CNN that turns the current camera picture into 800 tokens,
 two Transformer encoder layers with a learned summary token, and output heads conditioned late on the speed setting
 (and, in v6, the safe-mode flag). Steering depends only on the current picture; speed and pedal also receive a motion
 branch over the last 8 pictures. The v5 and v6 models are variants of it.

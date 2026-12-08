@@ -18,7 +18,7 @@ Third-person view, v6.0 in safe mode + 6 % on the same tracks, **never seen duri
 
 | roboracingleague_1 | generated_track | warren | warehouse | mini_monaco |
 |---|---|---|---|---|
-| [![](media/tp_v60_safe6_roboracingleague_1.gif)](media/tp_v60_safe6_roboracingleague_1.mp4) | [![](media/tp_v60_safe6_generated_track.gif)](media/tp_v60_safe6_generated_track.mp4) | [![](media/tp_v60_safe6_warren.gif)](media/tp_v60_safe6_warren.mp4) | [![](media/tp_v60_safe6_warehouse.gif)](media/tp_v60_safe6_warehouse.mp4) | *recording in progress* |
+| [![](media/tp_v60_safe6_roboracingleague_1.gif)](media/tp_v60_safe6_roboracingleague_1.mp4) | [![](media/tp_v60_safe6_generated_track.gif)](media/tp_v60_safe6_generated_track.mp4) | [![](media/tp_v60_safe6_warren.gif)](media/tp_v60_safe6_warren.mp4) | [![](media/tp_v60_safe6_warehouse.gif)](media/tp_v60_safe6_warehouse.mp4) | [![](media/tp_v60_safe6_mini_monaco.gif)](media/tp_v60_safe6_mini_monaco.mp4) |
 
 What the network sees (on-board camera, cropped to 294 × 384), v5.1 at 3 %:
 

@@ -1,7 +1,7 @@
 # DonkeySim Driver
 
 Camera-only autonomous racing in the [Donkey Car simulator](https://github.com/tawnkramer/gym-donkeycar), learned by
-imitation of an optimal-control expert.
+imitation of an optimal-control expert, with **HachamiNet**, a hybrid CNN–Transformer driving network.
 
 **Robocars – Group 06 (Tahfi Team)** · Mohamed Amine Youkaoui, Abdelwahab Laksiri, El Mehdi Sahhar, Youness El Assri
 EMINES – Mohammed VI Polytechnic University, Data Sciences track · supervised by Pr. Réda Dehak
@@ -49,12 +49,14 @@ painted line. The v6 models trade speed for generality: clean laps are 16–31 %
 3. **Data.** The expert drives while the car is disturbed on purpose; every picture is labelled with the expert's
    command from the actual state (DART-style), by every expert of the family. Recoveries, standing starts, too-fast
    entries and DAgger states complete the data.
-4. **Network.** A residual CNN (7 convolutions) turns the current picture into 800 tokens; two Transformer encoder layers
+4. **Network: HachamiNet.** A residual CNN (7 convolutions) turns the current picture into 800 tokens; two Transformer encoder layers
    with a summary token read them; heads output steering, pedal, a 1.5 s plan and auxiliary targets (speed, position,
    heading, curvature, a 5-class line mask). Steering depends only on the current picture; speed and pedal also see a
    motion branch over 8 pictures (0.5 s). The speed setting enters late, in the heads.
 5. **Generalisation (v6).** Training only on 102 randomly generated roads with random looks; the 16 validation roads and
    the 5 original tracks are never trained on.
+
+HachamiNet variants:
 
 | Model | Inputs | Parameters |
 |---|---|---|

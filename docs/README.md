@@ -13,7 +13,7 @@ hold the measurements and the reasons behind each design choice.
 | [04_recording_and_dataset.md](04_recording_and_dataset.md) | Recording (DART-style noise, recoveries), labels, cleaning, sampling, datasets |
 | [05_line_masks.md](05_line_masks.md) | Camera model, line detector, the 5-class picture mask |
 | [06_augmentation.md](06_augmentation.md) | Picture changes used in training |
-| [07_model_and_training.md](07_model_and_training.md) | The network, the losses, the training setup, DAgger, the v6 training plan |
+| [07_model_and_training.md](07_model_and_training.md) | HachamiNet (the network), the losses, the training setup, DAgger, the v6 training plan |
 | [08_v6_roads.md](08_v6_roads.md) | Generating closed roads in the simulator |
 | [09_testing_and_results.md](09_testing_and_results.md) | The live driving test and every result |
 | [10_experiments_and_explainability.md](10_experiments_and_explainability.md) | Lab findings and explainability studies on v4 and v5 |

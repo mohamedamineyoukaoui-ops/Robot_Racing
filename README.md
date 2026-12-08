@@ -69,23 +69,10 @@ tracks: 1–12 %).
 
 ## HachamiNet architecture
 
-```mermaid
-flowchart LR
-  IMG["current picture<br/>3 × 294 × 384"] --> CNN["residual CNN<br/>7 conv 3×3, stride 12<br/>→ 25 × 32 × 128"]
-  CNN --> TOK["800 tokens + 2D position<br/>+ learned summary token"]
-  TOK --> ENC["2 × Transformer encoder<br/>pre-norm, 4 heads,<br/>MLP 128→256→128"]
-  ENC -->|summary token| SH["shared layer<br/>128 → 128"]
-  ENC -->|every token| MASK["mask head<br/>5 classes per token"]
-  HIST["8 pictures, 0.5 s<br/>half resolution"] --> MOT["motion CNN<br/>4 strided conv → 2 × 2"]
-  SH --> FUS["fusion<br/>(128 + 128) → 128"]
-  MOT --> FUS
-  COND["speed setting %<br/>(+ safe mode in v6)"] --> STEER
-  COND --> PEDAL
-  SH --> STEER["steering head<br/>now + 1.5 s plan"]
-  SH --> AUX["road targets<br/>position, heading,<br/>curvature, next turn"]
-  FUS --> SPEED["speed head"]
-  FUS --> PEDAL["pedal head<br/>now + 1.5 s plan"]
-```
+<p align="center"><img src="docs/img/readme/hachaminet_architecture.png" width="100%"></p>
+<p align="center"><em>The road branch (current picture → CNN → 800 tokens → 2 attention layers) feeds a shared layer
+and four heads; the motion branch (8 pictures) reaches only the speed and pedal heads. Turquoise: driving outputs;
+light orange: auxiliary targets, used for training only.</em></p>
 
 | Block | Details |
 |---|---|
